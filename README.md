@@ -1,7 +1,7 @@
 
 # 🏎️ F1 Driver Stats App
 
-A modern Flutter application that brings Formula 1 driver information to your fingertips. Built with clean architecture, Cubit state management, and powered by the OpenF1 API [attached_file:1].
+A modern Flutter application that brings Formula 1 driver information to your fingertips. Built with clean architecture, Cubit state management, and powered by the OpenF1 API (https://openf1.org/).
 
 ## 📱 Demo & Gallery
 
