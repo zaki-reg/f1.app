@@ -6,6 +6,22 @@ class DriverCardTest extends StatelessWidget {
   final Driver driver;
   const DriverCardTest({super.key, required this.driver});
 
+  // Helper to safely get country flag path
+  String _getCountryFlagPath(String countryCode) {
+    if (countryCode.isEmpty) return '';
+    final String code = countryCode.toUpperCase().trim();
+
+    // Map API codes to Asset filenames if they differ
+    final Map<String, String> countryMap = {
+      'UK': 'GBR', // Example: API might send UK, you have GBR
+      'UAE': 'ARE',
+    };
+
+    final String filename = countryMap[code] ?? code;
+    return 'assets/vectors/countries/$filename.svg';
+  }
+
+  // Helper to map team names to logos
   String _getTeamLogoPath(String teamName) {
     final Map<String, String> teamMap = {
       'Kick Sauber': 'Alfa Romeo',
@@ -68,8 +84,7 @@ class DriverCardTest extends StatelessWidget {
                   ? Image.network(
                       driver.highResHeadshotUrl,
                       fit: BoxFit.cover,
-                      alignment:
-                          Alignment.topCenter, // Keeps head visible if cropped
+                      alignment: Alignment.topCenter,
                       errorBuilder: (context, error, stackTrace) => const Icon(
                           Icons.person,
                           color: Colors.white24,
@@ -97,10 +112,11 @@ class DriverCardTest extends StatelessWidget {
                           children: [
                             driver.countryCode.isNotEmpty
                                 ? SvgPicture.asset(
-                                    'assets/vectors/countries/${driver.countryCode.toUpperCase()}.svg',
+                                    _getCountryFlagPath(driver.countryCode),
                                     width: 25,
-                                    placeholderBuilder: (_) =>
-                                        const SizedBox(width: 25),
+                                    placeholderBuilder: (_) => const SizedBox(
+                                        width:
+                                            25), // Fallback if SVG fails to load
                                   )
                                 : const SizedBox(width: 25),
                             Text(
@@ -114,7 +130,7 @@ class DriverCardTest extends StatelessWidget {
                           ],
                         ),
 
-                        // Name Section - Uses Flexible to push against the team logo bottom
+                        // Name Section
                         Expanded(
                           child: Align(
                             alignment: Alignment.centerRight,
@@ -127,10 +143,9 @@ class DriverCardTest extends StatelessWidget {
                                 maxLines: 2,
                                 style: const TextStyle(
                                   fontFamily: 'FugazOne',
-                                  fontSize: 42, // Increased size
+                                  fontSize: 42,
                                   color: Colors.white,
-                                  height:
-                                      0.9, // Tighter line height for better stacking
+                                  height: 0.9,
                                 ),
                               ),
                             ),

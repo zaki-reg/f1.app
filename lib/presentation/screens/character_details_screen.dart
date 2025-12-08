@@ -7,7 +7,7 @@ class CharacterDetailsScreen extends StatelessWidget {
 
   const CharacterDetailsScreen({super.key, required this.driver});
 
-  // Helper to parse hex colors from API (e.g., "3671C6")
+  // Helper to parse hex colors
   Color _hexToColor(String hexCode) {
     if (hexCode.isEmpty) return Colors.grey;
     try {
@@ -18,7 +18,21 @@ class CharacterDetailsScreen extends StatelessWidget {
     }
   }
 
-  // Helper to map API team names to your existing assets
+  // Helper to safely get country flag path
+  String _getCountryFlagPath(String countryCode) {
+    if (countryCode.isEmpty) return '';
+    final String code = countryCode.toUpperCase().trim();
+
+    final Map<String, String> countryMap = {
+      'UK': 'GBR',
+      'UAE': 'ARE',
+    };
+
+    final String filename = countryMap[code] ?? code;
+    return 'assets/vectors/countries/$filename.svg';
+  }
+
+  // Helper to map API team names to assets
   String _getTeamLogoPath(String teamName) {
     final Map<String, String> teamMap = {
       'Kick Sauber': 'Alfa Romeo',
@@ -64,9 +78,9 @@ class CharacterDetailsScreen extends StatelessWidget {
     final teamColor = _hexToColor(driver.teamColour);
 
     return SliverAppBar(
-      expandedHeight: 450.0, // Increased slightly for better visual
+      expandedHeight: 450.0,
       pinned: true,
-      backgroundColor: Colors.black, // Collapsed color
+      backgroundColor: Colors.black,
       iconTheme: const IconThemeData(color: Colors.white),
       flexibleSpace: FlexibleSpaceBar(
         background: Stack(
@@ -79,8 +93,8 @@ class CharacterDetailsScreen extends StatelessWidget {
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
                   colors: [
-                    teamColor, // Start with Team Color
-                    Colors.black, // Fade to Black
+                    teamColor,
+                    Colors.black,
                   ],
                 ),
               ),
@@ -98,7 +112,7 @@ class CharacterDetailsScreen extends StatelessWidget {
               ),
             ),
 
-            // 3. Gradient Overlay (Transparent -> Black) for text readability
+            // 3. Gradient Overlay
             Container(
               decoration: BoxDecoration(
                 gradient: LinearGradient(
@@ -125,10 +139,10 @@ class CharacterDetailsScreen extends StatelessWidget {
       children: [
         Row(
           children: [
-            // Added check for empty country code to prevent crash
+            // Using helper method for flag
             if (driver.countryCode.isNotEmpty)
               SvgPicture.asset(
-                'assets/vectors/countries/${driver.countryCode.toUpperCase()}.svg',
+                _getCountryFlagPath(driver.countryCode),
                 width: 40,
                 placeholderBuilder: (_) => const SizedBox(width: 40),
               ),
@@ -169,7 +183,6 @@ class CharacterDetailsScreen extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
           Expanded(
-            // Added Expanded to prevent text overflow
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -186,12 +199,11 @@ class CharacterDetailsScreen extends StatelessWidget {
                     fontFamily: 'FugazOne',
                     fontSize: 20,
                   ),
-                  overflow: TextOverflow.ellipsis, // Handle long team names
+                  overflow: TextOverflow.ellipsis,
                 ),
               ],
             ),
           ),
-          // Use the helper for safe asset loading
           Image.asset(
             _getTeamLogoPath(driver.teamName),
             width: 60,
