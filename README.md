@@ -3,16 +3,13 @@
 
 A modern Flutter application that brings Formula 1 driver information to your fingertips. Built with clean architecture, Cubit state management, and powered by the OpenF1 API [attached_file:1].
 
-## 📱 Demo
-
-![F1 App Demo](https://github.com/user-attachments/assets/07ab4008-bf7a-40f1-a494-80ce207a7f1e)
-
-### Screenshots
+## 📱 Demo & Gallery
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/2a1404f6-7a56-4f1e-a6cc-1d19c07f93c6" width="250" />
-  <img src="https://github.com/user-attachments/assets/edaa5b65-e39d-40d3-a460-57020f1ff5c7" width="250" />
-  <img src="https://github.com/user-attachments/assets/d333faa0-eeb5-488f-9719-7be0addd511d" width="250" />
+  <img src="https://github.com/user-attachments/assets/07ab4008-bf7a-40f1-a494-80ce207a7f1e" width="22%" alt="App Demo GIF" />
+  <img src="https://github.com/user-attachments/assets/2a1404f6-7a56-4f1e-a6cc-1d19c07f93c6" width="22%" alt="Home Screen" />
+  <img src="https://github.com/user-attachments/assets/edaa5b65-e39d-40d3-a460-57020f1ff5c7" width="22%" alt="Driver Details Top" />
+  <img src="https://github.com/user-attachments/assets/d333faa0-eeb5-488f-9719-7be0addd511d" width="22%" alt="Driver Details Stats" />
 </p>
 
 ## ✨ Features
