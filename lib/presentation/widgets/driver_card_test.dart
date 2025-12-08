@@ -1,27 +1,30 @@
+import 'package:country_flags/country_flags.dart'; // Import the package
 import 'package:f1_app/data/models/driver.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/svg.dart';
 
 class DriverCardTest extends StatelessWidget {
   final Driver driver;
   const DriverCardTest({super.key, required this.driver});
 
-  // Helper to safely get country flag path
-  String _getCountryFlagPath(String countryCode) {
-    if (countryCode.isEmpty) return '';
-    final String code = countryCode.toUpperCase().trim();
+  // NEW: Helper to convert F1 codes to ISO 3166-1 Alpha-3 codes
+  String _getIsoCountryCode(String f1Code) {
+    if (f1Code.isEmpty) return '';
+    final code = f1Code.toUpperCase().trim();
 
-    // Map API codes to Asset filenames if they differ
-    final Map<String, String> countryMap = {
-      'UK': 'GBR', // Example: API might send UK, you have GBR
+    const Map<String, String> f1ToIso = {
+      'NED': 'NLD', // Max Verstappen
+      'GER': 'DEU', // Nico Hulkenberg
+      'DEN': 'DNK', // Kevin Magnussen
+      'MON': 'MCO', // Charles Leclerc
       'UAE': 'ARE',
+      'KSA': 'SAU',
+      'UK': 'GBR', // Just in case
     };
 
-    final String filename = countryMap[code] ?? code;
-    return 'assets/vectors/countries/$filename.svg';
+    return f1ToIso[code] ?? code;
   }
 
-  // Helper to map team names to logos
+  // ... (keep _getTeamLogoPath and _formatDriverName and _hexToColor as they were) ...
   String _getTeamLogoPath(String teamName) {
     final Map<String, String> teamMap = {
       'Kick Sauber': 'Alfa Romeo',
@@ -36,7 +39,6 @@ class DriverCardTest extends StatelessWidget {
     return 'assets/images/logos/$filename.png';
   }
 
-  // Helper to format name: "Max VERSTAPPEN" -> "Max\nVERSTAPPEN"
   String _formatDriverName(String fullName) {
     int lastSpace = fullName.lastIndexOf(' ');
     if (lastSpace != -1) {
@@ -111,14 +113,14 @@ class DriverCardTest extends StatelessWidget {
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
                             driver.countryCode.isNotEmpty
-                                ? SvgPicture.asset(
-                                    _getCountryFlagPath(driver.countryCode),
-                                    width: 25,
-                                    placeholderBuilder: (_) => const SizedBox(
-                                        width:
-                                            25), // Fallback if SVG fails to load
+                                ? CountryFlag.fromCountryCode(
+                                    _getIsoCountryCode(driver.countryCode),
+                                    theme: ImageTheme(
+                                      height: 20,
+                                      width: 30,
+                                    ),
                                   )
-                                : const SizedBox(width: 25),
+                                : const SizedBox(width: 30),
                             Text(
                               driver.nameAcronym,
                               style: const TextStyle(
