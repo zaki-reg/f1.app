@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Generator: Adobe Illustrator 27.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
 <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 viewBox="0 0 230 153.33" enable-background="new 0 0 230 153.33" xml:space="preserve">
+	 viewBox="0 0 230 153.333" enable-background="new 0 0 230 153.333" xml:space="preserve">
 <g>
-	<polygon fill="#005596" points="101.06,55.76 101.06,0 59.24,0 59.24,55.76 0,55.76 0,97.58 59.24,97.58 59.24,153.33 
-		101.06,153.33 101.06,97.58 230,97.58 230,55.76 	"/>
-	<rect x="101.06" y="97.58" fill="#FFFFFF" width="128.94" height="55.76"/>
-	<rect x="0" y="97.58" fill="#FFFFFF" width="59.24" height="55.76"/>
-	<rect x="101.06" y="0" fill="#FFFFFF" width="128.94" height="55.76"/>
-	<rect x="0" y="0" fill="#FFFFFF" width="59.24" height="55.76"/>
+	<polygon fill="#005596" points="101.061,55.758 101.061,0 59.243,0 59.243,55.758 0,55.758 0,97.576 59.243,97.576 59.243,153.333 
+		101.061,153.333 101.061,97.576 230,97.576 230,55.758 	"/>
+	<rect x="101.061" y="97.576" fill="#FFFFFF" width="128.939" height="55.757"/>
+	<rect x="0" y="97.576" fill="#FFFFFF" width="59.243" height="55.757"/>
+	<rect x="101.061" y="0" fill="#FFFFFF" width="128.939" height="55.758"/>
+	<rect x="0" y="0" fill="#FFFFFF" width="59.243" height="55.758"/>
 </g>
 </svg>

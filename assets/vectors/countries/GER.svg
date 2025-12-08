@@ -1,21 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 153.33">
-  <defs>
-    <style>
-      .cls-1 {
-        fill: #ec1c24;
-      }
-
-      .cls-2 {
-        fill: #fd0;
-      }
-
-      .cls-3 {
-        fill: #231f20;
-      }
-    </style>
-  </defs>
-  <rect class="cls-3" y="0" width="230" height="51.1"/>
-  <rect class="cls-2" y="102.23" width="230" height="51.1"/>
-  <rect class="cls-1" y="51.12" width="230" height="51.1"/>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 27.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 230 153.333" enable-background="new 0 0 230 153.333" xml:space="preserve">
+<g>
+	<rect x="0" y="0" fill="#231F20" width="230" height="51.105"/>
+	<rect x="0" y="102.228" fill="#FFDD00" width="230" height="51.104"/>
+	<rect x="0" y="51.124" fill="#EC1C24" width="230" height="51.105"/>
+</g>
 </svg>

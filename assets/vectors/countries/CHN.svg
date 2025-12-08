@@ -1,21 +1,18 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 153.33">
-  <defs>
-    <style>
-      .cls-1 {
-        fill: #ffde00;
-        fill-rule: evenodd;
-      }
-
-      .cls-2 {
-        fill: #de290f;
-      }
-    </style>
-  </defs>
-  <rect class="cls-2" width="230" height="153.33"/>
-  <polygon class="cls-1" points="38.03 15.07 43.17 30.96 59.9 30.93 46.35 40.71 51.55 56.58 38.03 46.74 24.52 56.58 29.72 40.71 16.17 30.93 32.89 30.96 38.03 15.07"/>
-  <polygon class="cls-1" points="79.3 8.05 78.8 13.6 83.94 15.78 78.49 17.01 78.01 22.57 75.15 17.78 69.71 19.04 73.38 14.84 70.5 10.06 75.64 12.26 79.3 8.05"/>
-  <polygon class="cls-1" points="97.17 25.06 94.57 29.99 98.48 33.97 92.98 33.02 90.39 37.96 89.59 32.45 84.08 31.52 89.1 29.06 88.28 23.54 92.17 27.54 97.17 25.06"/>
-  <polygon class="cls-1" points="98.93 50.79 94.48 54.16 96.34 59.42 91.75 56.24 87.32 59.63 88.93 54.29 84.33 51.13 89.91 51.01 91.5 45.67 93.34 50.93 98.93 50.79"/>
-  <polygon class="cls-1" points="83.91 69.01 78.52 70.47 78.26 76.04 75.2 71.37 69.82 72.84 73.32 68.5 70.25 63.85 75.47 65.83 78.96 61.48 78.68 67.05 83.91 69.01"/>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 27.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 230 153.333" enable-background="new 0 0 230 153.333" xml:space="preserve">
+<g>
+	<rect x="0" y="0" fill-rule="evenodd" clip-rule="evenodd" fill="#DE290F" width="230" height="153.333"/>
+	<polygon fill-rule="evenodd" clip-rule="evenodd" fill="#FFDE00" points="38.033,15.071 43.172,30.958 59.9,30.926 46.348,40.713 
+		51.548,56.581 38.033,46.742 24.519,56.581 29.719,40.713 16.167,30.926 32.895,30.958 	"/>
+	<polygon fill-rule="evenodd" clip-rule="evenodd" fill="#FFDE00" points="79.301,8.049 78.797,13.601 83.94,15.776 78.494,17.012 
+		78.011,22.566 75.149,17.779 69.707,19.037 73.385,14.841 70.505,10.065 75.639,12.259 	"/>
+	<polygon fill-rule="evenodd" clip-rule="evenodd" fill="#FFDE00" points="97.173,25.055 94.569,29.988 98.48,33.968 92.976,33.021 
+		90.391,37.963 89.593,32.446 84.084,31.52 89.095,29.057 88.276,23.543 92.171,27.538 	"/>
+	<polygon fill-rule="evenodd" clip-rule="evenodd" fill="#FFDE00" points="98.926,50.791 94.479,54.164 96.34,59.42 91.751,56.242 
+		87.317,59.632 88.928,54.294 84.327,51.133 89.912,51.013 91.502,45.669 93.342,50.932 	"/>
+	<polygon fill-rule="evenodd" clip-rule="evenodd" fill="#FFDE00" points="83.908,69.014 78.516,70.468 78.257,76.037 
+		75.205,71.369 69.818,72.844 73.324,68.504 70.253,63.847 75.472,65.833 78.961,61.48 78.681,67.048 	"/>
+</g>
 </svg>
