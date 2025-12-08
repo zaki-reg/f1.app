@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 27.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 230 153.33" enable-background="new 0 0 230 153.33" xml:space="preserve">
+<g>
+	<rect x="0" y="0" fill="#FFFFFF" width="230" height="153.33"/>
+	<rect x="0" y="0" fill="#006233" width="115" height="153.33"/>
+	<g>
+		<defs>
+			<path id="SVGID_00000181067003056365219290000002841663860172896446_" d="M-6.48-4.32h242.96v161.97H-6.48V-4.32z M124.78,109.06
+				c17.89,0,32.39-14.5,32.39-32.39c0-17.89-14.5-32.39-32.39-32.39c-17.89,0-32.39,14.5-32.39,32.39
+				C92.39,94.56,106.89,109.06,124.78,109.06"/>
+		</defs>
+		<clipPath id="SVGID_00000067945621636955879550000000353495116794745485_">
+			<use xlink:href="#SVGID_00000181067003056365219290000002841663860172896446_"  overflow="visible"/>
+		</clipPath>
+		
+			<circle clip-path="url(#SVGID_00000067945621636955879550000000353495116794745485_)" fill="#D21034" cx="115" cy="76.67" r="40.49"/>
+	</g>
+	<polygon fill="#D21034" points="151.63,76.67 132.37,70.41 128.62,81.96 	"/>
+	<polygon fill="#D21034" points="151.63,76.67 132.37,82.92 128.62,71.37 	"/>
+	<polygon fill="#D21034" points="137.64,95.92 137.64,75.68 125.49,75.68 	"/>
+	<polygon fill="#D21034" points="137.64,95.92 125.74,79.54 135.56,72.4 	"/>
+	<polygon fill="#D21034" points="137.64,57.41 125.74,73.79 135.56,80.93 	"/>
+	<polygon fill="#D21034" points="137.64,57.41 137.64,77.66 125.49,77.66 	"/>
+	<polygon fill="#D21034" points="115,88.57 134.26,82.31 130.5,70.76 	"/>
+	<polygon fill="#D21034" points="115,88.57 126.9,72.19 136.73,79.33 	"/>
+	<polygon fill="#D21034" points="115,64.77 126.9,81.15 136.73,74.01 	"/>
+	<polygon fill="#D21034" points="115,64.77 134.26,71.02 130.5,82.58 	"/>
+</g>
+</svg>

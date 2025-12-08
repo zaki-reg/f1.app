@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 27.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 230 153.33" enable-background="new 0 0 230 153.33" xml:space="preserve">
+<g>
+	<path fill="#FFFFFF" d="M0,0h230v153.33H0V0z"/>
+	<path fill="#006233" d="M0,0h115v153.33H0V0z"/>
+	<g>
+		<defs>
+			<path id="SVGID_00000110437426409286818980000010112282019222546597_" d="M-6.48-4.32h242.96v161.97H-6.48V-4.32z M124.78,109.06
+				c17.89,0,32.39-14.5,32.39-32.39c0-17.89-14.5-32.39-32.39-32.39s-32.39,14.5-32.39,32.39
+				C92.39,94.56,106.89,109.06,124.78,109.06"/>
+		</defs>
+		<clipPath id="SVGID_00000113321329858200804030000004592037623975008676_">
+			<use xlink:href="#SVGID_00000110437426409286818980000010112282019222546597_"  overflow="visible"/>
+		</clipPath>
+		
+			<circle clip-path="url(#SVGID_00000113321329858200804030000004592037623975008676_)" fill="#D21034" cx="115" cy="76.67" r="40.49"/>
+	</g>
+	<g>
+		<g>
+			<g id="t">
+				<path id="o" fill="#D21034" d="M117.58,56.67l-19.26-6.26l-3.75,11.55L117.58,56.67z"/>
+				<g transform="scale(1,-1)">
+					<path id="o_1_" fill="#D21034" d="M117.58,56.67l-19.26,6.26l-3.75-11.55L117.58,56.67z"/>
+				</g>
+			</g>
+			<g id="f">
+				<g id="t_1_">
+					<path id="o_2_" fill="#D21034" d="M103.59,75.92V55.68H91.44L103.59,75.92z"/>
+					<g transform="rotate(72)">
+						<path id="o_3_" fill="#D21034" d="M103.59,75.92l-11.9-16.38l9.83-7.14L103.59,75.92z"/>
+					</g>
+				</g>
+			</g>
+			<g>
+				<g id="t_2_">
+					<path id="o_4_" fill="#D21034" d="M103.59,37.41l-11.9,16.38l9.83,7.14L103.59,37.41z"/>
+					<g transform="rotate(-72)">
+						<path id="o_5_" fill="#D21034" d="M103.59,37.41v20.25H91.44L103.59,37.41z"/>
+					</g>
+				</g>
+				<g>
+					<g transform="translate(34.045085,20)">
+						<g id="t_3_">
+							<path id="o_6_" fill="#D21034" d="M80.96,68.57l19.26-6.26l-3.75-11.55L80.96,68.57z"/>
+							<g transform="scale(1,-1)">
+								<path id="o_7_" fill="#D21034" d="M80.96,68.57l11.9-16.38l9.83,7.14L80.96,68.57z"/>
+							</g>
+						</g>
+						<g id="f_1_">
+							<g id="t_4_">
+								<path id="o_8_" fill="#D21034" d="M80.96,44.77l11.9,16.38l9.83-7.14L80.96,44.77z"/>
+								<g transform="rotate(144)">
+									<path id="o_9_" fill="#D21034" d="M80.96,44.77l19.26,6.26l-3.75,11.55L80.96,44.77z"/>
+								</g>
+							</g>
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>
