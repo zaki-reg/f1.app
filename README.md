@@ -6,11 +6,17 @@ A modern Flutter application that brings Formula 1 driver information to your fi
 ## 📱 Demo & Gallery
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/07ab4008-bf7a-40f1-a494-80ce207a7f1e" width="22%" alt="App Demo GIF" />
-  <img src="https://github.com/user-attachments/assets/2a1404f6-7a56-4f1e-a6cc-1d19c07f93c6" width="22%" alt="Home Screen" />
-  <img src="https://github.com/user-attachments/assets/edaa5b65-e39d-40d3-a460-57020f1ff5c7" width="22%" alt="Driver Details Top" />
-  <img src="https://github.com/user-attachments/assets/d333faa0-eeb5-488f-9719-7be0addd511d" width="22%" alt="Driver Details Stats" />
+  <img src="https://github.com/user-attachments/assets/7877d960-348b-4ba8-8471-f4a58c1eaef8" width="30%" alt="F1 Demo Video" />
+  <img src="https://github.com/user-attachments/assets/11e3edf9-bb18-4745-9af7-a375cf055668" width="30%" alt="Drivers Screen" />
+  <img src="https://github.com/user-attachments/assets/270e68b3-251e-4bb0-8ff9-0f446830b194" width="30%" alt="Driver Detail Screen" />
 </p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0057f87b-afa9-4e51-b47e-58c50ffb8c2f" width="30%" alt="Driver Detail Screen 2" />
+  <img src="https://github.com/user-attachments/assets/494a339c-5b48-40d1-93f0-a78394b1a636" width="30%" alt="Driver Detail Screen 3" />
+  <img src="https://github.com/user-attachments/assets/df6b99da-b08d-4697-8bb0-273e3405951e" width="30%" alt="Races Screen" />
+</p>
+
 
 ## ✨ Features
 
