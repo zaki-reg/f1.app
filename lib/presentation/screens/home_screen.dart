@@ -1,4 +1,5 @@
 import 'package:f1_app/constants/app_colors.dart';
+import 'package:f1_app/constants/strings.dart';
 import 'package:f1_app/data/models/driver.dart';
 import 'package:f1_app/logic/cubit/drivers_cubit.dart';
 import 'package:f1_app/presentation/widgets/driver_card.dart';
@@ -18,7 +19,6 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   void initState() {
     super.initState();
-    // Just call the method; it will trigger the state change and UI rebuild
     context.read<DriversCubit>().getAllDrivers();
   }
 
@@ -66,9 +66,15 @@ class _HomeScreenState extends State<HomeScreen> {
       itemCount: drivers.length,
       physics: const ClampingScrollPhysics(),
       itemBuilder: (context, index) {
-        // return DriverCard(driver: drivers[index]);
-        return DriverCardTest(
-          driver: drivers[index],
+        final driver = drivers[index];
+
+        return GestureDetector(
+          onTap: () {
+            // Navigate using the named route and pass the driver object
+            Navigator.pushNamed(context, characterDetailsScreen,
+                arguments: driver);
+          },
+          child: DriverCardTest(driver: driver),
         );
       },
     );

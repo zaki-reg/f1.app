@@ -7,17 +7,26 @@ part 'drivers_state.dart';
 
 class DriversCubit extends Cubit<DriversState> {
   final DriversRepository driversRepository;
-  late List<Driver> drivers;
 
   DriversCubit(this.driversRepository) : super(DriversInitial());
 
   Future<void> getAllDrivers() async {
+    // 1. Emit loading state first
+    emit(DriversLoading());
+
     try {
-      final fetchedDrivers = await driversRepository.getAllDrivers();
-      drivers = fetchedDrivers;
-      emit(DriversLoaded(drivers));
+      final drivers = await driversRepository.getAllDrivers();
+
+      // OpenF1 'latest' might return duplicates (e.g. from multiple practice sessions if not filtered).
+      // This simple logic removes duplicates based on driver number.
+      final uniqueDrivers = <int, Driver>{};
+      for (var d in drivers) {
+        uniqueDrivers[d.driverNumber] = d;
+      }
+
+      emit(DriversLoaded(uniqueDrivers.values.toList()));
     } catch (e) {
-      emit(DriversError(error: 'Failed to load drivers'));
+      emit(DriversError(error: 'Failed to load drivers: $e'));
     }
   }
 }

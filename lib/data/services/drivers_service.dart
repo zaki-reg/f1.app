@@ -9,8 +9,8 @@ class DriversService {
     BaseOptions options = BaseOptions(
       baseUrl: baseUrl,
       receiveDataWhenStatusError: true,
-      connectTimeout: Duration(seconds: 20),
-      receiveTimeout: Duration(seconds: 20),
+      connectTimeout: const Duration(seconds: 20),
+      receiveTimeout: const Duration(seconds: 20),
     );
 
     dio = Dio(options);
@@ -18,13 +18,13 @@ class DriversService {
 
   Future<List<dynamic>> getAllDrivers() async {
     try {
+      // dio.get automatically joins baseUrl and path
       Response response = await dio.get(getDriversUrl);
-      await Future.delayed(Duration(seconds: 2));
-      debugPrint('Data we got: $response');
 
-      return response.data;
+      // Note: OpenF1 returns a List directly, not a map with a 'data' key
+      return response.data as List<dynamic>;
     } catch (e) {
-      debugPrint(e.toString());
+      debugPrint("API Error: ${e.toString()}");
       return [];
     }
   }
